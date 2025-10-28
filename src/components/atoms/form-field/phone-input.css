@@ -1,0 +1,30 @@
+/* phone-input.css */
+.custom-phone-input {
+    width: 100%;
+    padding: 0.5rem;
+    background-color: white;
+    border: 1px solid #d1d5db; /* Couleur gris clair */
+    border-radius: 0.375rem; /* Rounded borders */
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); /* Ombre subtile */
+  }
+  
+  .custom-phone-input:focus {
+    border-color: #3b82f6; /* Couleur bleue lors du focus */
+    outline: none;
+  }
+  
+  .custom-phone-input-error {
+    border-color: #ef4444; /* Couleur rouge si erreur */
+  }
+  
+  .custom-phone-input-label {
+    font-size: 0.875rem; /* Taille de texte pour le label */
+    color: #4b5563; /* Couleur du texte */
+  }
+  
+  .custom-phone-input-error-message {
+    margin-top: 0.25rem;
+    font-size: 0.875rem;
+    color: #ef4444; /* Couleur rouge pour le message d'erreur */
+  }
+  

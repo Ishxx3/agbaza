@@ -1,0 +1,52 @@
+# robots.txt pour Compta-AI
+# Développé par IMPACT PRINT OF AFRICA
+# Site web: https://iprintofafrica.com
+
+User-agent: *
+# Interdire les dossiers sensibles
+Disallow: /admin/
+Disallow: /login/
+Disallow: /register/
+Disallow: /dashboard/
+Disallow: /config/
+Disallow: /api/
+Disallow: /backend/
+
+# Empêcher l'indexation des fichiers potentiellement inutiles
+Disallow: /*.json$
+Disallow: /*.ts$
+Disallow: /*.tsx$
+Disallow: /*.map$
+Disallow: /*.env
+
+# Autoriser tout le reste
+Allow: /
+
+# Sitemaps pour aider les crawlers à explorer le site efficacement
+Sitemap: https://compta-ai.iprintofafrica.com/sitemap.xml
+
+# Fréquence de crawl (non obligatoire mais conseillé pour certains bots)
+Crawl-delay: 1
+
+# Directives spécifiques aux bots connus
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+# Bloquer les scrapers souvent malveillants
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: Yandex
+Disallow: /
